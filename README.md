@@ -30,22 +30,13 @@ Meu objetivo é criar um ambiente onde estudantes e profissionais possam aprende
 ---
 
 ## 🗂 Repositórios em destaque
-- 📌 **Lives** — Material completo das lives semanais (scripts + exercícios)  
-- 📌 **sqlserver-portfolio** — Modelo de portfólio SQL Server para iniciantes  
-*(Você pode personalizar os repositórios fixados no seu perfil posteriormente.)*
+📁 **Palestras-Infnet-RAG-Ponta-a-Ponta-SQLServer** - Palestra sobre RAG no SQL Server 2025 de ponta a ponta.
+📁 **CodaCE-ConcorrenciaBD** - Palestra sobre concorrência de banco de dados para Desenvolvedores.
+📁 **MVPConf2025-SQLServerScripts** - Duas Palestras no evento anula MVP Conf 2025.
+
 
 ---
 
-## Tecnologias que utilizo diariamente
-- **Microsoft SQL Server**
-- **Azure SQL Database & Managed Instance**
-- **SQL Server Integration Services (SSIS)**
-- **Query Tuning & Execution Plans**
-- **PowerShell para Administração SQL**
-- **GitHub & SSMS 22 – Versionamento de scripts**
-- **Azure Data Factory & ETL**
-
----
 
 ## Onde me encontrar
 
