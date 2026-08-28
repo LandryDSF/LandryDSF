@@ -31,7 +31,9 @@ Meu objetivo é criar um ambiente onde estudantes e profissionais possam aprende
 
 ## 🗂 Repositórios em destaque
 📁 **Palestras-Infnet-RAG-Ponta-a-Ponta-SQLServer** - Palestra sobre RAG no SQL Server 2025 de ponta a ponta.
+
 📁 **CodaCE-ConcorrenciaBD** - Palestra sobre concorrência de banco de dados para Desenvolvedores.
+
 📁 **MVPConf2025-SQLServerScripts** - Duas Palestras no evento anula MVP Conf 2025.
 
 
