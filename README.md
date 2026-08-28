@@ -48,10 +48,18 @@ Meu objetivo é criar um ambiente onde estudantes e profissionais possam aprende
 ---
 
 ## Onde me encontrar
-- 🎥 **YouTube:** https://youtube.com/@prof-landrySQLServerExpert  
-- 🌐 **Site Oficial:** https://sqlserver-expert.com.br  
-- 📸 **Instagram:** https://instagram.com/sqlserver.expert  
-- 💼 **LinkedIn:** https://linkedin.com/in/landry-duailibe  
+
+- 🎥 **YouTube:** [Canal SQL Server Expert](https://www.youtube.com/@prof-landrySQLServerExpert)
+
+- 💼 **LinkedIn:** [Landry Duailibe](https://www.linkedin.com/in/landryduailibe/)
+
+- 📸 **Instagram:** @sqlserver.expert
+
+- 📸 **TikTok:** @sqlserver.expert
+
+- 🌐 **Blog:** [SQL Server Expert](https://sqlserver-expert.hashnode.dev/)
+
+- 🎓 **Cursos:** [Site Oficial](https://sqlserver-expert.com.br)
 
 Se quiser aprender SQL Server do zero ou evoluir até o nível Sênior, acompanhe meus conteúdos e faça parte da **Comunidade SQL Server Expert**.
 
